@@ -1,3 +1,8 @@
 html {
     scroll-behavior:smooth;
 }
+
+table {
+    border-color:darkslategrey;
+    border-style:inset;
+}
